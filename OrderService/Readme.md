@@ -12,7 +12,7 @@ Swagger UI - http://localhost:8081/swagger-ui/index.html
 
 
 -----Execution Instructions--------
-
+To build the app -> mvn clean install
 To run the app -> mvn clean spring-boot:run
 To run the test -> mvn test
 
