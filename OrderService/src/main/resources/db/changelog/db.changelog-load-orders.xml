@@ -1,0 +1,24 @@
+<databaseChangeLog
+ xmlns="http://www.liquibase.org/xml/ns/dbchangelog"
+ xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+ xsi:schemaLocation="
+   http://www.liquibase.org/xml/ns/dbchangelog
+   https://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-latest.xsd">
+
+    <changeSet id="1" author="sujith">
+
+        <loadData
+		    file="classpath:db/data/orders.csv"
+		    tableName="orders"
+		    separator=",">
+		</loadData>
+
+    </changeSet>
+    
+    <changeSet id="reset-order-sequence" author="sujith">
+	    <sql>
+	        ALTER TABLE orders ALTER COLUMN order_id RESTART WITH 11;
+	    </sql>
+	</changeSet>
+
+</databaseChangeLog>

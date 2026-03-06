@@ -1,0 +1,20 @@
+<databaseChangeLog
+ xmlns="http://www.liquibase.org/xml/ns/dbchangelog"
+ xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+ xsi:schemaLocation="
+   http://www.liquibase.org/xml/ns/dbchangelog
+   https://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-latest.xsd">
+
+    <changeSet id="1" author="sujith">
+        <createTable tableName="inventory">
+            <column name="batch_id" type="INT">
+                <constraints primaryKey="true"/>
+            </column>
+            <column name="product_id" type="INT"/>
+            <column name="product_name" type="VARCHAR(100)"/>
+            <column name="quantity" type="INT"/>
+            <column name="expiry_date" type="DATE"/>
+        </createTable>
+    </changeSet>
+
+</databaseChangeLog>
